@@ -1,4 +1,3 @@
-"use client";
 import React from 'react';
 
 interface FeatureCardProps {
@@ -9,13 +8,13 @@ interface FeatureCardProps {
 
 export function FeatureCard({ icon, title, description }: FeatureCardProps) {
   return (
-    <div className="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow duration-300 text-center">
-      <div className="text-[#003366] mb-4 flex justify-center">
+    <div className="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition-all duration-300 text-center border-t-4 border-[#8B1E1E] hover:bg-[#FAF7F2]">
+      <div className="text-[#E59A1F] mb-4 flex justify-center">
         {icon}
       </div>
-      <h3 className="text-xl font-semibold text-gray-800 mb-2">{title}</h3>
+      <h3 className="text-xl font-semibold text-[#2B2B2B] mb-2">{title}</h3>
       {description && (
-        <p className="text-gray-600 text-sm">{description}</p>
+        <p className="text-[#6B6B6B] text-sm">{description}</p>
       )}
     </div>
   );
