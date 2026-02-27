@@ -20,7 +20,7 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="w-10 h-10 bg-[#F4B400] rounded-lg flex items-center justify-center">
-                 <img src="/images/logo_top.jpeg" alt="Swaad Express Logo" className="w-10 h-10 " />
+                 <img src="/images/Logo_top.jpeg" alt="Swaad Express Logo" className="w-10 h-10 " />
               </div>
               <span className="text-xl font-bold text-white">Swaad Express</span>
             </div>

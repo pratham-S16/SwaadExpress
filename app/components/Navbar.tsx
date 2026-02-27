@@ -15,7 +15,7 @@ export function Navbar() {
           {/* Logo */}
           <div className="flex items-center space-x-2">
             <img
-              src="/images/logo_top.jpeg"
+              src="/images/Logo_top.jpeg"
               alt="Swaad Express Logo"
               className="w-28 h-16 "
             />
