@@ -36,8 +36,8 @@ export function Navbar() {
           </div>
 
           {/* CTA Button - Desktop */}
-          {/* <div className="hidden md:block">
-              <Button variant="primary" className="w-full">
+          <div className="hidden md:block">
+              {/* <Button variant="primary" className="w-full">
                 <a
                   href="https://wa.me/919278000399?text=Hello%20I%20want%20to%20order"
                   target="_blank"
@@ -45,8 +45,26 @@ export function Navbar() {
                 >
                   Order Now
                 </a>
-              </Button>
-          </div> */}
+              </Button> */}
+              
+                <div className=" flex space-x-4 items-center justify-center">
+                  <p>Order on:</p>
+              <a
+                href="https://www.swiggy.com/direct/brand/378471?source=swiggy-direct&subSource=google"
+                className="w-14 h-14 bg-[#6B1515] rounded-full flex items-center justify-center  hover:bg-[#E59A1F] transition-colors duration-200 text-white text-sm font-semibold"
+                aria-label="Swiggy"
+              >
+                <h4>Swiggy</h4>
+              </a>
+               <a
+                href="https://zomato.onelink.me/xqzv/r8liz3ud"
+                className="w-14 h-14 bg-[#6B1515] rounded-full flex items-center justify-center  hover:bg-[#E59A1F] transition-colors duration-200 text-white text-sm font-semibold"
+                aria-label="zomato"
+              >
+                <h4>Zomato</h4>
+              </a>
+            </div>
+          </div>
 
           {/* Mobile Menu Button */}
           <button
@@ -76,15 +94,23 @@ export function Navbar() {
                   {link}
                 </a>
               ))}
-              <Button variant="primary" className="cursor-pointer w-full">
-                <a
-                  href="https://wa.me/919278000399?text=Hello%20I%20want%20to%20order!"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Order Now
-                </a>
-              </Button>
+             <div className=" flex space-x-4 items-center justify-center">
+                  <p>Order on:</p>
+              <a
+                href="https://www.swiggy.com/direct/brand/378471?source=swiggy-direct&subSource=google"
+                className="w-14 h-14 bg-[#6B1515] rounded-full flex items-center justify-center  hover:bg-[#E59A1F] transition-colors duration-200 text-white text-sm font-semibold"
+                aria-label="Swiggy"
+              >
+                <h4>Swiggy</h4>
+              </a>
+               <a
+                href="https://zomato.onelink.me/xqzv/r8liz3ud"
+                className="w-14 h-14 bg-[#6B1515] rounded-full flex items-center justify-center  hover:bg-[#E59A1F] transition-colors duration-200 text-white text-sm font-semibold"
+                aria-label="zomato"
+              >
+                <h4>Zomato</h4>
+              </a>
+            </div>
             </div>
           </div>
         )}
